@@ -1,0 +1,69 @@
+name: CI
+
+# 门禁：格式检查、静态检查、单元测试、干净构建。
+# 截图回归后置：云端无 KVM 加速且截图基线尚未建立，
+# 待 M2 卡片流定型后以宿主机截图测试接入，见 docs/07 第 2.3 节。
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+
+      # 快照推送可能丢失 gradlew 执行位（新仓 CI run #1 因此在 ktlint 步
+      # Permission denied），检出后显式补回，不依赖推送保留文件模式。
+      - name: Restore gradlew executable bit
+        run: chmod +x ./gradlew
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+          # 官方 setup-java 内置 Gradle 依赖缓存：减少 Maven Central 重复下载，
+          # 降低限流（429）导致依赖解析失败的概率（CI run #5 即因此失败）。
+          cache: gradle
+
+      # 不用 setup-android 动作：其默认安装的 tools 包已被 Google 下线，
+      # 首次 CI 因此失败。runner 预装 SDK，脚本直接用其 sdkmanager。
+      - name: Install SDK packages
+        run: bash scripts/ci-setup-sdk.sh
+
+      - name: Format check (ktlint)
+        run: ./gradlew ktlintCheck --no-daemon
+
+      - name: Static check (Android lint)
+        run: ./gradlew :app:lintDebug --no-daemon
+
+      - name: Unit tests
+        run: >-
+          ./gradlew --no-daemon
+          :app:testDebugUnitTest
+          :core:designsystem:testDebugUnitTest
+          :core:model:testDebugUnitTest
+          :core:common:testDebugUnitTest
+          :core:database:testDebugUnitTest
+          :core:network:testDebugUnitTest
+          :data:repository:testDebugUnitTest
+
+      - name: Clean build
+        run: ./gradlew clean :app:assembleDebug --no-daemon
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: yuanlai-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

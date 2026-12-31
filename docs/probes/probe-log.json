@@ -1,0 +1,414 @@
+{
+  "mode": "probe (P-02 sequence, snapshot reuses search data)",
+  "request_count": 12,
+  "requests": [
+    {
+      "seq": 1,
+      "label": "rate-limit-before",
+      "path": "/rate_limit",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 42,
+      "x_ratelimit_used": 18,
+      "x_ratelimit_reset": 1798291671,
+      "x_ratelimit_resource": "core",
+      "etag_present": false,
+      "body_bytes": 427,
+      "elapsed_ms": 573,
+      "at_utc": "2026-12-26T13:18:33+00:00"
+    },
+    {
+      "seq": 2,
+      "label": "search-top-stars",
+      "path": "/search/repositories?q=stars%3A%3E50000&sort=stars&order=desc&per_page=20",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 10,
+      "x_ratelimit_remaining": 9,
+      "x_ratelimit_used": 1,
+      "x_ratelimit_reset": 1798291175,
+      "x_ratelimit_resource": "search",
+      "etag_present": false,
+      "body_bytes": 114085,
+      "elapsed_ms": 1149,
+      "at_utc": "2026-12-26T13:18:35+00:00"
+    },
+    {
+      "seq": 3,
+      "label": "search-new-30d",
+      "path": "/search/repositories?q=created%3A%3E%3D2026-11-26+stars%3A%3E100&sort=stars&order=desc&per_page=20",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 10,
+      "x_ratelimit_remaining": 9,
+      "x_ratelimit_used": 1,
+      "x_ratelimit_reset": 1798291177,
+      "x_ratelimit_resource": "search",
+      "etag_present": false,
+      "body_bytes": 108607,
+      "elapsed_ms": 1071,
+      "at_utc": "2026-12-26T13:18:37+00:00"
+    },
+    {
+      "seq": 4,
+      "label": "search-active-7d",
+      "path": "/search/repositories?q=pushed%3A%3E%3D2026-12-19+stars%3A%3E10000&sort=updated&order=desc&per_page=20",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 10,
+      "x_ratelimit_remaining": 9,
+      "x_ratelimit_used": 1,
+      "x_ratelimit_reset": 1798291179,
+      "x_ratelimit_resource": "search",
+      "etag_present": false,
+      "body_bytes": 109658,
+      "elapsed_ms": 1060,
+      "at_utc": "2026-12-26T13:18:39+00:00"
+    },
+    {
+      "seq": 5,
+      "label": "repo-detail:codecrafters-io/build-your-own-x",
+      "path": "/repos/codecrafters-io/build-your-own-x",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 53,
+      "x_ratelimit_used": 7,
+      "x_ratelimit_reset": 1798293649,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 7041,
+      "elapsed_ms": 784,
+      "at_utc": "2026-12-26T13:18:41+00:00"
+    },
+    {
+      "seq": 6,
+      "label": "repo-detail:sindresorhus/awesome",
+      "path": "/repos/sindresorhus/awesome",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 50,
+      "x_ratelimit_used": 10,
+      "x_ratelimit_reset": 1798292547,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 5576,
+      "elapsed_ms": 493,
+      "at_utc": "2026-12-26T13:18:42+00:00"
+    },
+    {
+      "seq": 7,
+      "label": "repo-detail:walidboulanouar/freefall",
+      "path": "/repos/walidboulanouar/freefall",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 54,
+      "x_ratelimit_used": 6,
+      "x_ratelimit_reset": 1798292557,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 5847,
+      "elapsed_ms": 605,
+      "at_utc": "2026-12-26T13:18:44+00:00"
+    },
+    {
+      "seq": 8,
+      "label": "repo-detail:openbot-hub/openbot",
+      "path": "/repos/openbot-hub/openbot",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 50,
+      "x_ratelimit_used": 10,
+      "x_ratelimit_reset": 1798292805,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 6476,
+      "elapsed_ms": 648,
+      "at_utc": "2026-12-26T13:18:45+00:00"
+    },
+    {
+      "seq": 9,
+      "label": "repo-detail:morluto/rea",
+      "path": "/repos/morluto/rea",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 43,
+      "x_ratelimit_used": 17,
+      "x_ratelimit_reset": 1798292007,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 5214,
+      "elapsed_ms": 593,
+      "at_utc": "2026-12-26T13:18:47+00:00"
+    },
+    {
+      "seq": 10,
+      "label": "repo-detail-conditional:codecrafters-io/build-your-own-x",
+      "path": "/repos/codecrafters-io/build-your-own-x",
+      "conditional_if_none_match": true,
+      "status": 304,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 41,
+      "x_ratelimit_used": 19,
+      "x_ratelimit_reset": 1798291876,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 0,
+      "elapsed_ms": 544,
+      "at_utc": "2026-12-26T13:18:49+00:00"
+    },
+    {
+      "seq": 11,
+      "label": "repo-detail-conditional:sindresorhus/awesome",
+      "path": "/repos/sindresorhus/awesome",
+      "conditional_if_none_match": true,
+      "status": 304,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 36,
+      "x_ratelimit_used": 24,
+      "x_ratelimit_reset": 1798291841,
+      "x_ratelimit_resource": "core",
+      "etag_present": true,
+      "body_bytes": 0,
+      "elapsed_ms": 783,
+      "at_utc": "2026-12-26T13:18:50+00:00"
+    },
+    {
+      "seq": 12,
+      "label": "rate-limit-after",
+      "path": "/rate_limit",
+      "conditional_if_none_match": false,
+      "status": 200,
+      "x_ratelimit_limit": 60,
+      "x_ratelimit_remaining": 57,
+      "x_ratelimit_used": 3,
+      "x_ratelimit_reset": 1798291297,
+      "x_ratelimit_resource": "core",
+      "etag_present": false,
+      "body_bytes": 424,
+      "elapsed_ms": 644,
+      "at_utc": "2026-12-26T13:18:52+00:00"
+    }
+  ],
+  "snapshot": {
+    "path": "docs/probes/sample-snapshot.json",
+    "version": "probe-20261226T131832Z",
+    "generated_at": "2026-12-26T13:18:32+00:00",
+    "bytes": 79671,
+    "gzip_bytes": 13357,
+    "completeness": {
+      "item_count": 58,
+      "metadata_fields": {
+        "full_name": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "name": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "owner_login": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "owner_avatar_url": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "html_url": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "description": {
+          "missing": 1,
+          "total": 58,
+          "missing_rate": 0.0172
+        },
+        "language": {
+          "missing": 7,
+          "total": 58,
+          "missing_rate": 0.1207
+        },
+        "topics": {
+          "missing": 10,
+          "total": 58,
+          "missing_rate": 0.1724
+        },
+        "stargazers_count": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "forks_count": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "open_issues_count": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "created_at": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "pushed_at": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "updated_at": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "license_spdx": {
+          "missing": 1,
+          "total": 58,
+          "missing_rate": 0.0172
+        },
+        "default_branch": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "archived": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "is_fork": {
+          "missing": 0,
+          "total": 58,
+          "missing_rate": 0.0
+        },
+        "homepage": {
+          "missing": 15,
+          "total": 58,
+          "missing_rate": 0.2586
+        }
+      },
+      "editorial_fields": {
+        "chinese_title": {
+          "missing": 58,
+          "total": 58,
+          "missing_rate": 1.0
+        },
+        "one_line_guide": {
+          "missing": 58,
+          "total": 58,
+          "missing_rate": 1.0
+        },
+        "channel": {
+          "missing": 58,
+          "total": 58,
+          "missing_rate": 1.0
+        },
+        "cover_image_ref": {
+          "missing": 58,
+          "total": 58,
+          "missing_rate": 1.0
+        }
+      }
+    }
+  },
+  "rate_limit_before": {
+    "resources": {
+      "code_search": {
+        "limit": 60,
+        "remaining": 42,
+        "reset": 1798291671,
+        "used": 18
+      },
+      "core": {
+        "limit": 60,
+        "remaining": 42,
+        "reset": 1798291671,
+        "used": 18
+      },
+      "graphql": {
+        "limit": 0,
+        "remaining": 0,
+        "reset": 1798294713,
+        "used": 0
+      },
+      "integration_manifest": {
+        "limit": 5000,
+        "remaining": 5000,
+        "reset": 1798294713,
+        "used": 0
+      },
+      "search": {
+        "limit": 10,
+        "remaining": 10,
+        "reset": 1798291173,
+        "used": 0
+      }
+    },
+    "rate": {
+      "limit": 60,
+      "remaining": 42,
+      "reset": 1798291671,
+      "used": 18
+    }
+  },
+  "rate_limit_after": {
+    "resources": {
+      "code_search": {
+        "limit": 60,
+        "remaining": 57,
+        "reset": 1798291297,
+        "used": 3
+      },
+      "core": {
+        "limit": 60,
+        "remaining": 57,
+        "reset": 1798291297,
+        "used": 3
+      },
+      "graphql": {
+        "limit": 0,
+        "remaining": 0,
+        "reset": 1798294733,
+        "used": 0
+      },
+      "integration_manifest": {
+        "limit": 5000,
+        "remaining": 5000,
+        "reset": 1798294733,
+        "used": 0
+      },
+      "search": {
+        "limit": 10,
+        "remaining": 10,
+        "reset": 1798291193,
+        "used": 0
+      }
+    },
+    "rate": {
+      "limit": 60,
+      "remaining": 57,
+      "reset": 1798291297,
+      "used": 3
+    }
+  },
+  "detail_picks": [
+    "codecrafters-io/build-your-own-x",
+    "sindresorhus/awesome",
+    "walidboulanouar/freefall",
+    "openbot-hub/openbot",
+    "morluto/rea"
+  ]
+}

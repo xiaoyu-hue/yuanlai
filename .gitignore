@@ -1,0 +1,38 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+*.p12
+.env
+.env.*
+!.env.example
+
+# Generated and local files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+.DS_Store
+*.log
+
+# Snapshot pipeline working files
+tools/snapshot-pipeline/work/
+tools/snapshot-pipeline/cache/
+
+.kotlin/
+__pycache__/

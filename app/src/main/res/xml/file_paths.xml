@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider 共享范围：仅应用专属下载目录中的安装包，供系统安装器读取。 -->
+<paths>
+    <external-files-path
+        name="apk_external"
+        path="Download/apk/" />
+    <files-path
+        name="apk_internal"
+        path="apk/" />
+</paths>

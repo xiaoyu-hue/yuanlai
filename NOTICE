@@ -1,0 +1,53 @@
+Yuanlai (源来)
+Copyright 2026 xiaoyu-hue
+
+This product includes software developed by the Yuanlai Project.
+
+Licensing summary
+-----------------
+- Source code and build scripts: Apache License, Version 2.0
+  (see the LICENSE file in the repository root).
+- Documentation (docs/, README.md, CHANGELOG.md and other project
+  documents): Creative Commons Attribution 4.0 International
+  (CC BY 4.0; see docs/LICENSE).
+- Third-party components and dependencies listed below retain their
+  original licenses and copyright notices. Nothing in this project's
+  licenses replaces or overrides those terms.
+- Names, screenshots and content of third-party projects displayed by
+  the app belong to their respective owners and are not covered by
+  this project's licenses.
+
+Third-party components and dependencies
+---------------------------------------
+Runtime dependencies (full registry: docs/DEPENDENCIES.md):
+
+- AndroidX Compose BOM 2026.12.00 — Apache-2.0
+- AndroidX Activity Compose 1.13.1 — Apache-2.0
+- AndroidX Navigation Compose 2.10.2 — Apache-2.0
+- AndroidX DataStore Preferences 1.3.0 — Apache-2.0
+- AndroidX Core KTX 1.20.0 — Apache-2.0
+- AndroidX Room 2.8.5 — Apache-2.0
+- AndroidX Lifecycle ViewModel Compose 2.11.0 — Apache-2.0
+- AndroidX Lifecycle Runtime Compose 2.11.0 — Apache-2.0
+- OkHttp 5.5.1 — Apache-2.0
+- Retrofit 3.0.0 — Apache-2.0
+- kotlinx.serialization JSON 1.13.0 — Apache-2.0
+- kotlinx.coroutines Android 1.11.0 — Apache-2.0
+- Coil Compose 3.7.0 — Apache-2.0
+- Coil Network OkHttp 3.7.0 — Apache-2.0
+
+Build and test dependencies:
+
+- Android Gradle Plugin 9.5.3 — Apache-2.0
+- Kotlin (including Compose and serialization plugins) 2.5.0 — Apache-2.0
+- KSP 2.3.16 — Apache-2.0
+- ktlint Gradle plugin 15.0.1 — MIT
+- JUnit 4.13.2 — EPL-1.0
+- Robolectric 4.18.1 — MIT
+- AndroidX Test Core 1.7.0 — Apache-2.0
+- kotlinx.coroutines Test 1.11.0 — Apache-2.0
+
+Each component above is distributed under its original license;
+copyright remains with its respective authors. The Apache License 2.0
+text is in the LICENSE file. MIT and EPL-1.0 texts are available from
+their respective projects and are recorded in docs/DEPENDENCIES.md.
